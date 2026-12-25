@@ -53,8 +53,8 @@ export default function Home() {
         <SelectedWorkSection />
         <ProcessSection />
         <WhySection />
-        <AboutSection />
         <PricingSection />
+        <AboutSection />
         <GuaranteeSection />
         <LandingPageBonus />
         <FAQSection />
